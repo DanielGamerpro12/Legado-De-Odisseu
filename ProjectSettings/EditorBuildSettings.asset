@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Menu.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Modo Historia.unity
+    guid: b563d6e6241678d49b72890abbd06564
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_1.unity
+    guid: 151498459e08de84e89b19396e4f2700
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_2.unity
+    guid: 35393deabf1e5ea4ab476953b91222ef
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_3.unity
+    guid: 17e6c1a1bd92cdc4c8308a8fdbcdd606
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_4.unity
+    guid: 74b91dd5dd4d46942835eaf9dc2d8f11
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_5.unity
+    guid: 07a149a687beb5f44932a9541f616477
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_6.unity
+    guid: 134dbf4ee4e888e43a6649cfbb844f1a
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_7.unity
+    guid: a71bcb9c13882a244b44da915fe7636f
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_8.unity
+    guid: 92371d750cdc64949ac14baa9c960d62
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_9.unity
+    guid: 224a797e871c7e94cb92adae09980bf3
+  - enabled: 1
+    path: Assets/Scenes/Niveis/Nivel_10.unity
+    guid: 593d88010863d6749b05271663d533cf
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

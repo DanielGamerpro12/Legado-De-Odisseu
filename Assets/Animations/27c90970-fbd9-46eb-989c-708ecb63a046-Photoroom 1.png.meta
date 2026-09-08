@@ -1,0 +1,579 @@
+fileFormatVersion: 2
+guid: 1c8f6f904e15a894e9e3e85350208591
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8030719944963806165
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_0
+  - first:
+      213: 2885999113239259439
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_1
+  - first:
+      213: 2528605327238098361
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_2
+  - first:
+      213: 5974424400579854693
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_3
+  - first:
+      213: 2514942298139740453
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_4
+  - first:
+      213: -6299230747869484066
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_5
+  - first:
+      213: -3897772086059651495
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_6
+  - first:
+      213: 1368476822123367459
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_7
+  - first:
+      213: -7470039923588181603
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_8
+  - first:
+      213: -2018494536816735042
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_9
+  - first:
+      213: -7574353326043834996
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_10
+  - first:
+      213: 7935060590222683566
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_11
+  - first:
+      213: -4309435600010788059
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_12
+  - first:
+      213: -3941629262377787507
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_13
+  - first:
+      213: 6884904774782304481
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_14
+  - first:
+      213: -6242901752542083441
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_15
+  - first:
+      213: 203359927514844666
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_16
+  - first:
+      213: 3196734479857409391
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_17
+  - first:
+      213: -5076853132927472022
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_18
+  - first:
+      213: -5056955474592499067
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_19
+  - first:
+      213: -8674339508930831864
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_20
+  - first:
+      213: -523588972614504467
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_21
+  - first:
+      213: -2434799108951718386
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_22
+  - first:
+      213: 5788799970093818230
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_23
+  - first:
+      213: 2883779501661082765
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_24
+  - first:
+      213: -8552388568168178897
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_25
+  - first:
+      213: 3334870065723577982
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_26
+  - first:
+      213: 1564385449000374947
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_27
+  - first:
+      213: -7669595933650758135
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_28
+  - first:
+      213: -4302985251087924815
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_29
+  - first:
+      213: 4234557594032506394
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_30
+  - first:
+      213: -822301510804840945
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_31
+  - first:
+      213: 4088127319768225268
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_32
+  - first:
+      213: 7081115712053478821
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_33
+  - first:
+      213: 4745446211988341583
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_34
+  - first:
+      213: 8034364817368828856
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_35
+  - first:
+      213: -5080567963610459949
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_36
+  - first:
+      213: 7184575584243492016
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_37
+  - first:
+      213: 6660868385119302087
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_38
+  - first:
+      213: 2318613602567480043
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_39
+  - first:
+      213: 1967365842753395665
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_40
+  - first:
+      213: 3541096543775755484
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_41
+  - first:
+      213: -1174998365876031434
+    second: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_0
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 599
+        width: 172
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3563acd39d27f60800000000000000
+      internalID: 8030719944963806165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_4
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 599
+        width: 165
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529493702bed6e220800000000000000
+      internalID: 2514942298139740453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_5
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 599
+        width: 167
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb65037203a498a0800000000000000
+      internalID: -6299230747869484066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_6
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 599
+        width: 167
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e2bf260f458e9c0800000000000000
+      internalID: -3897772086059651495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_27
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 207
+        width: 120
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a215730740d5b510800000000000000
+      internalID: 1564385449000374947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_28
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 206
+        width: 126
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90657f3322f109590800000000000000
+      internalID: -7669595933650758135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_29
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 206
+        width: 127
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1c82b56b9b844c0800000000000000
+      internalID: -4302985251087924815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_30
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 206
+        width: 126
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a168d3532bb24ca30800000000000000
+      internalID: 4234557594032506394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_31
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 206
+        width: 125
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ed536f1299694f0800000000000000
+      internalID: -822301510804840945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_32
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 206
+        width: 128
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5da533322fbb830800000000000000
+      internalID: 4088127319768225268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_33
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 207
+        width: 126
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a58266093d254260800000000000000
+      internalID: 7081115712053478821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_34
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 206
+        width: 125
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43c946ff263bd140800000000000000
+      internalID: 4745446211988341583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 843ecaa46475bba47b0c4d394671d9f5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_0: 8030719944963806165
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_1: 2885999113239259439
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_10: -7574353326043834996
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_11: 7935060590222683566
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_12: -4309435600010788059
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_13: -3941629262377787507
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_14: 6884904774782304481
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_15: -6242901752542083441
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_16: 203359927514844666
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_17: 3196734479857409391
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_18: -5076853132927472022
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_19: -5056955474592499067
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_2: 2528605327238098361
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_20: -8674339508930831864
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_21: -523588972614504467
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_22: -2434799108951718386
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_23: 5788799970093818230
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_24: 2883779501661082765
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_25: -8552388568168178897
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_26: 3334870065723577982
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_27: 1564385449000374947
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_28: -7669595933650758135
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_29: -4302985251087924815
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_3: 5974424400579854693
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_30: 4234557594032506394
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_31: -822301510804840945
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_32: 4088127319768225268
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_33: 7081115712053478821
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_34: 4745446211988341583
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_35: 8034364817368828856
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_36: -5080567963610459949
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_37: 7184575584243492016
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_38: 6660868385119302087
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_39: 2318613602567480043
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_4: 2514942298139740453
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_40: 1967365842753395665
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_41: 3541096543775755484
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_42: -1174998365876031434
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_5: -6299230747869484066
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_6: -3897772086059651495
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_7: 1368476822123367459
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_8: -7470039923588181603
+      27c90970-fbd9-46eb-989c-708ecb63a046-Photoroom 1_9: -2018494536816735042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

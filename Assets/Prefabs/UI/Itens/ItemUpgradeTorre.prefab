@@ -224,6 +224,7 @@ GameObject:
   - component: {fileID: 3255143785679333092}
   - component: {fileID: 3415382522457024596}
   - component: {fileID: 5658117753415215276}
+  - component: {fileID: 1666180040516590184}
   m_Layer: 5
   m_Name: btnUpgrade
   m_TagString: Untagged
@@ -344,6 +345,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1666180040516590184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1033772679539699855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomBotao
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &3546247844349774692
 GameObject:
   m_ObjectHideFlags: 0
@@ -1011,6 +1025,7 @@ GameObject:
   - component: {fileID: 6924822737841781929}
   - component: {fileID: 8094500909582684347}
   - component: {fileID: 8843537795527138063}
+  - component: {fileID: 248053954331995974}
   m_Layer: 5
   m_Name: btnAtivar
   m_TagString: Untagged
@@ -1132,3 +1147,16 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &248053954331995974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9222641203494293227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomBotao
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}

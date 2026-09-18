@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 8961132}
   - component: {fileID: 8961134}
   - component: {fileID: 8961133}
+  - component: {fileID: 8961135}
   m_Layer: 5
   m_Name: logo
   m_TagString: Untagged
@@ -194,6 +195,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8961131}
   m_CullTransparentMesh: 1
+--- !u!95 &8961135
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8961131}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: fdb7cb119e98c4f4e8add9a91c019d24, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &10872068
 GameObject:
   m_ObjectHideFlags: 0
@@ -1111,18 +1134,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 130420263}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &130420261
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1173,7 +1184,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &153053546
 GameObject:
   m_ObjectHideFlags: 0
@@ -1423,18 +1434,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 220667851}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &220667849
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1485,7 +1484,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &234208732
 GameObject:
   m_ObjectHideFlags: 0
@@ -1731,18 +1730,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 265702828}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &265702826
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1793,7 +1780,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &266764874
 GameObject:
   m_ObjectHideFlags: 0
@@ -2303,18 +2290,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 327100761}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &327100759
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2365,7 +2340,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 97e5b0f9c595a59458c11245fad2dd68, type: 3}
 --- !u!1 &346022269
 GameObject:
   m_ObjectHideFlags: 0
@@ -3595,18 +3570,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 547081101}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &547081099
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3657,7 +3620,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -4086,7 +4049,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Este jogo foi produzido pela Jaule e desenvolvido por Daniel Gon\xE7alves,
     com o objetivo de ser um tower defense unico, com uma historia envolvente, jogabilidade
-    simples de ser entendida e uma gameplay divertida para todos os jogadores."
+    simples de ser entendida e uma gameplay divertida para todos os jogadores.\n\n\n\n
+    Conhe\xE7a-nos Mais "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 36b0428bd0e5ca94ca8b28516c7597cb, type: 2}
   m_sharedMaterial: {fileID: 8348684004008449920, guid: 36b0428bd0e5ca94ca8b28516c7597cb, type: 2}
@@ -4166,6 +4130,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 656090942}
   m_CullTransparentMesh: 1
+--- !u!4 &662794718 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2155058341663472057, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+  m_PrefabInstance: {fileID: 1587665257206304478}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &667637761
 GameObject:
   m_ObjectHideFlags: 0
@@ -4273,18 +4242,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 667637766}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &667637764
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4335,7 +4292,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &667724622
 GameObject:
   m_ObjectHideFlags: 0
@@ -4828,7 +4785,7 @@ RectTransform:
   - {fileID: 547081097}
   - {fileID: 1350194836}
   - {fileID: 656090943}
-  - {fileID: 1432393676}
+  - {fileID: 1458744463}
   m_Father: {fileID: 1435814229}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -4943,18 +4900,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 692291226}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &692291224
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5005,7 +4950,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &732191531
 GameObject:
   m_ObjectHideFlags: 0
@@ -5102,18 +5047,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 732191536}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &732191534
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5164,7 +5097,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &742832593
 GameObject:
   m_ObjectHideFlags: 0
@@ -5319,18 +5252,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 767517078}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &767517076
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5381,7 +5302,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 97e5b0f9c595a59458c11245fad2dd68, type: 3}
 --- !u!1 &804048433
 GameObject:
   m_ObjectHideFlags: 0
@@ -5586,18 +5507,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 872268761}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &872268759
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5648,7 +5557,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &906140221
 GameObject:
   m_ObjectHideFlags: 0
@@ -5662,6 +5571,7 @@ GameObject:
   - component: {fileID: 906140224}
   - component: {fileID: 906140223}
   - component: {fileID: 906140226}
+  - component: {fileID: 906140227}
   m_Layer: 5
   m_Name: btnJogar
   m_TagString: Untagged
@@ -5757,18 +5667,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 906140226}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &906140224
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5819,7 +5717,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
+--- !u!95 &906140227
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906140221}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 0026a826946477043bde00cea8b4e6bd, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &924598838
 GameObject:
   m_ObjectHideFlags: 0
@@ -6498,81 +6418,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1048121392}
   m_CullTransparentMesh: 1
---- !u!1 &1079325929
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1079325930}
-  - component: {fileID: 1079325932}
-  - component: {fileID: 1079325931}
-  m_Layer: 5
-  m_Name: Image (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1079325930
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1079325929}
-  m_LocalRotation: {x: -0, y: -0, z: 0.70710576, w: 0.70710784}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1220355675}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1079325931
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1079325929}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1079325932
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1079325929}
-  m_CullTransparentMesh: 1
 --- !u!1 &1079509003
 GameObject:
   m_ObjectHideFlags: 0
@@ -6756,18 +6601,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1089016010}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: 
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1089016008
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6818,7 +6651,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &1092440482
 GameObject:
   m_ObjectHideFlags: 0
@@ -7439,9 +7272,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1886999992}
-  - {fileID: 2130287025}
+  m_Children: []
   m_Father: {fileID: 1884273488}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -7505,18 +7336,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1207558793}
-        m_TargetAssemblyTypeName: PannelNiveis, Assembly-CSharp
-        m_MethodName: 
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1207558791
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7530,14 +7349,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: -4092580190271463771, guid: 8f2c5961864110743aeef1dd85cf4d38, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7567,7 +7386,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &1220355674
 GameObject:
   m_ObjectHideFlags: 0
@@ -7599,9 +7418,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1918046539}
-  - {fileID: 1079325930}
+  m_Children: []
   m_Father: {fileID: 1884273488}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -7665,18 +7482,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1220355679}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1220355677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7690,14 +7495,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 2628732420579250641, guid: aebea4c0dcc456b4db9a53ac7cecef6e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7727,7 +7532,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &1270216140
 GameObject:
   m_ObjectHideFlags: 0
@@ -7824,18 +7629,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1270216145}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1270216143
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7886,7 +7679,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &1288673020
 GameObject:
   m_ObjectHideFlags: 0
@@ -8662,81 +8455,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1361805028}
   m_CullTransparentMesh: 1
---- !u!1 &1432393675
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1432393676}
-  - component: {fileID: 1432393678}
-  - component: {fileID: 1432393677}
-  m_Layer: 5
-  m_Name: Image
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1432393676
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1432393675}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 687577282}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 419, y: -831}
-  m_SizeDelta: {x: 400, y: 400}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1432393677
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1432393675}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.3301887, g: 0.15107691, b: 0.15107691, a: 0.6117647}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 21254c057f7e9544b8ad6bfc92355f39, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1432393678
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1432393675}
-  m_CullTransparentMesh: 1
 --- !u!1 &1435814225
 GameObject:
   m_ObjectHideFlags: 0
@@ -8966,18 +8684,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1437982446}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1437982444
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9028,7 +8734,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &1440421718
 GameObject:
   m_ObjectHideFlags: 0
@@ -9089,6 +8795,303 @@ MonoBehaviour:
   itemUpgradeTorre: {fileID: 4259287870571019274, guid: 614ae4e1ce2a88846b6c80ae1c9a27a1, type: 3}
   txtMoedas: {fileID: 1985548930}
   pnlUpgradeTorre: {fileID: 924598840}
+--- !u!1 &1443445726
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1443445727}
+  - component: {fileID: 1443445728}
+  m_Layer: 0
+  m_Name: AudioMusica
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1443445727
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1443445726}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -3.33544, y: -6.07333, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 662794718}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &1443445728
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1443445726}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!1 &1458744462
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1458744463}
+  - component: {fileID: 1458744467}
+  - component: {fileID: 1458744466}
+  - component: {fileID: 1458744465}
+  - component: {fileID: 1458744464}
+  - component: {fileID: 1458744468}
+  m_Layer: 5
+  m_Name: Button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1458744463
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1458744462}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 687577282}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 387.27, y: -810}
+  m_SizeDelta: {x: 160, y: 147.7557}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1458744464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1458744462}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9a540fdbac4833459937197e950be89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+--- !u!114 &1458744465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1458744462}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1458744466}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1458744464}
+        m_TargetAssemblyTypeName: AbrirSite, Assembly-CSharp
+        m_MethodName: Abrir
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: https://jaule-inc.github.io/Jaule/
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &1458744466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1458744462}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 21254c057f7e9544b8ad6bfc92355f39, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1458744467
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1458744462}
+  m_CullTransparentMesh: 1
+--- !u!95 &1458744468
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1458744462}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3c2690eef5e3ef84283f875e3c48108b, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1521739177
 GameObject:
   m_ObjectHideFlags: 0
@@ -9884,7 +9887,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!114 &1696468334
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10257,14 +10260,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 5244994486052735252, guid: fb72bb1ae03782b4b80e027fb157ad1d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10389,18 +10392,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1847564180}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &1847564178
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10451,7 +10442,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &1884273487
 GameObject:
   m_ObjectHideFlags: 0
@@ -10515,81 +10506,6 @@ MonoBehaviour:
   btnIniciar: {fileID: 130420258}
   btnEsquerda: {fileID: 1207558788}
   btnDireita: {fileID: 1220355674}
---- !u!1 &1886999991
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1886999992}
-  - component: {fileID: 1886999994}
-  - component: {fileID: 1886999993}
-  m_Layer: 5
-  m_Name: Image
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1886999992
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1886999991}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1207558789}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1886999993
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1886999991}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1886999994
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1886999991}
-  m_CullTransparentMesh: 1
 --- !u!1 &1893260442
 GameObject:
   m_ObjectHideFlags: 0
@@ -10802,81 +10718,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1908263614}
   m_CullTransparentMesh: 1
---- !u!1 &1918046538
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1918046539}
-  - component: {fileID: 1918046541}
-  - component: {fileID: 1918046540}
-  m_Layer: 5
-  m_Name: Image
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1918046539
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1918046538}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1220355675}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1918046540
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1918046538}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1918046541
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1918046538}
-  m_CullTransparentMesh: 1
 --- !u!1 &1922037256
 GameObject:
   m_ObjectHideFlags: 0
@@ -11046,6 +10887,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioMng
   audioMusica: {fileID: 0}
   audioSFX: {fileID: 0}
+  audioMarcha: {fileID: 0}
 --- !u!4 &1960734244
 Transform:
   m_ObjectHideFlags: 0
@@ -11478,18 +11320,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 2041359534}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &2041359532
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11540,7 +11370,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &2064001044
 GameObject:
   m_ObjectHideFlags: 0
@@ -11774,18 +11604,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 2067056227}
-        m_TargetAssemblyTypeName: SomBotao, Assembly-CSharp
-        m_MethodName: Clique
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &2067056225
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11836,7 +11654,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SomBotao
-  somClique: {fileID: 8300000, guid: e15a50d30e4ee024caf0821a03e273a5, type: 3}
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &2099474970
 GameObject:
   m_ObjectHideFlags: 0
@@ -11984,81 +11802,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2126012419}
   m_CullTransparentMesh: 1
---- !u!1 &2130287024
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2130287025}
-  - component: {fileID: 2130287027}
-  - component: {fileID: 2130287026}
-  m_Layer: 5
-  m_Name: Image (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &2130287025
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2130287024}
-  m_LocalRotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1207558789}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &2130287026
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2130287024}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &2130287027
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2130287024}
-  m_CullTransparentMesh: 1
 --- !u!1001 &1587665257206304478
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12119,6 +11862,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5412231329992801575, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: musica
+      value: 
+      objectReference: {fileID: 8300000, guid: 1a4fbafcf8c996f4483750d732c06fa9, type: 3}
     - target: {fileID: 5852734984488282159, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
       propertyPath: m_fontAsset
       value: 
@@ -12135,6 +11882,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameManager
       objectReference: {fileID: 0}
+    - target: {fileID: 6665313645351938939, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: Loop
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7051318397652572219, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: audioMarcha
+      value: 
+      objectReference: {fileID: 1587665257206304479}
+    - target: {fileID: 7051318397652572219, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: audioMusica
+      value: 
+      objectReference: {fileID: 1443445728}
     - target: {fileID: 7898684507429425963, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
       propertyPath: m_fontAsset
       value: 
@@ -12147,15 +11906,56 @@ PrefabInstance:
       propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8506289005553622592, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: niveis.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8506289005553622592, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: 'niveis.Array.data[5]'
+      value: 
+      objectReference: {fileID: 11400000, guid: e6f6b916098401a45a47b5f268123cad, type: 2}
+    - target: {fileID: 8506289005553622592, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: 'niveis.Array.data[6]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 82802a140a035e44a8bdfdf8ff16728e, type: 2}
+    - target: {fileID: 8506289005553622592, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: 'niveis.Array.data[7]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 2dfb09450c7bd104b85a26dd3bbe1411, type: 2}
+    - target: {fileID: 8506289005553622592, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: 'niveis.Array.data[8]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f115431be90b9440b06770bbe46dce0, type: 2}
+    - target: {fileID: 8506289005553622592, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: 'niveis.Array.data[9]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 2d6e3fda67c717e438a3b6822effc513, type: 2}
     - target: {fileID: 8543891046015992160, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8917227504979456288, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9064551923457822498, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 9008583787103919889, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 2155058341663472057, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1443445727}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+--- !u!82 &1587665257206304479 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 2750244454559870367, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+  m_PrefabInstance: {fileID: 1587665257206304478}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

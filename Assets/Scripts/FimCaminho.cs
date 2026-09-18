@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class FimCaminho : MonoBehaviour
 {
+    public AudioClip dor;
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.tag.Equals("Inimigo"))
@@ -11,6 +12,10 @@ public class FimCaminho : MonoBehaviour
             CanvasGameMng.PannelGamePlay.DecrementarVidaJogador(valorDano);
             CanvasGameMng.PannelGamePlay.ContarInimigoMorto();
             collision.gameObject.SetActive(false);
+            GameManager.Audios.TocarSom(dor);
         }
+        
     }
+
+
 }

@@ -175,6 +175,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 802e3a7ebf75fe349b1de8fcbcaffb0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  somTiro: {fileID: 8300000, guid: 4da2627ecdb939145b5d5fb6153800cd, type: 3}
 --- !u!114 &653018560191111789
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -87,6 +87,7 @@ GameObject:
   - component: {fileID: 3293947499067777542}
   - component: {fileID: 7738143663127657575}
   - component: {fileID: 6602240826761084650}
+  - component: {fileID: 6128486699540580778}
   m_Layer: 7
   m_Name: btnDestruir
   m_TagString: Untagged
@@ -208,6 +209,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &6128486699540580778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 728218148753838405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomBotao
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &1028083248482232407
 GameObject:
   m_ObjectHideFlags: 0
@@ -572,6 +586,7 @@ GameObject:
   - component: {fileID: 927354522433298416}
   - component: {fileID: 1941971735811623052}
   - component: {fileID: 5602971095330309201}
+  - component: {fileID: 4167552916563549642}
   m_Layer: 7
   m_Name: btnCancelar
   m_TagString: Untagged
@@ -693,6 +708,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4167552916563549642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9090878859375311654}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomBotao
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &9198954671625054152
 GameObject:
   m_ObjectHideFlags: 0

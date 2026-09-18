@@ -13,14 +13,22 @@ public class PannelConfig : MonoBehaviour
         sldMusica.value = config.volumeMusica;
         sldSFX.value = config.volumeSFX;
     }
+
     public void AlterarVolumeSliderMusica()
     {
         DBMng.SalvarVolumes(sldMusica.value, sldSFX.value);
-        GameManager.Audios.AtualizarVolumes(sldMusica.value, sldSFX.value);
+        GameManager.Audios.AtualizarVolumes(
+            sldMusica.value,
+            sldSFX.value
+        );
     }
+
     public void AlterarVolumeSliderSFX()
     {
         DBMng.SalvarVolumes(sldMusica.value, sldSFX.value);
-        GameManager.Audios.AtualizarVolumes(sldMusica.value, sldSFX.value);
+        GameManager.Audios.AtualizarVolumes(
+            sldMusica.value,
+            sldSFX.value
+        );
     }
 }

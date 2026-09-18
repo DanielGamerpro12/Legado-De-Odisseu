@@ -182,6 +182,7 @@ GameObject:
   - component: {fileID: 7654885844481369943}
   - component: {fileID: 2367958686401837991}
   - component: {fileID: 3437827537040971664}
+  - component: {fileID: 325193343910801155}
   m_Layer: 5
   m_Name: btnComprar
   m_TagString: Untagged
@@ -303,6 +304,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &325193343910801155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5021623525882147733}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a29b51e609b534fbfbc7097ee870d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomBotao
+  somBotao: {fileID: 8300000, guid: 90cb9662f2f411346ab4dafee5e5d579, type: 3}
 --- !u!1 &5543060059958724674
 GameObject:
   m_ObjectHideFlags: 0

@@ -20,4 +20,4 @@ MonoBehaviour:
     tempoTotal: 0
     melhorPontuacao: 0
     completado: 0
-  icone: {fileID: 21300000, guid: 229a2d7929188ea438fa244574abdeb7, type: 3}
+  icone: {fileID: 6139247884567752043, guid: 5acdf393e133a6d4690ba0fc701ce076, type: 3}

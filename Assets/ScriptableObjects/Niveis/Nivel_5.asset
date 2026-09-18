@@ -16,5 +16,8 @@ MonoBehaviour:
     id: 5
     nome: Nivel 5
     totalInimigos: 200
+    totalMoedasColetadas: 0
+    tempoTotal: 0
+    melhorPontuacao: 0
     completado: 0
-  icone: {fileID: 21300000, guid: dcadea30d9487a142b42dff1361b36cf, type: 3}
+  icone: {fileID: -1053522836, guid: 5acdf393e133a6d4690ba0fc701ce076, type: 3}

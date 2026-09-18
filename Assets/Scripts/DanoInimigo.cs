@@ -8,8 +8,13 @@ public class DanoInimigo : MonoBehaviour
     public int valorInimigo;
     public Slider sldVidaInimigo;
 
+    // Som tocado quando o inimigo morrer
+    public AudioClip somMorte;
+
     private Animator animator;
     private bool estaMorto = false;
+
+    private MarchaInimigosMng marchaInimigos;
 
     void Start()
     {
@@ -17,14 +22,23 @@ public class DanoInimigo : MonoBehaviour
 
         sldVidaInimigo.maxValue = vidaInimigo;
         sldVidaInimigo.value = vidaInimigo;
+
+        // Encontra o gerenciador da marcha
+        marchaInimigos = FindObjectOfType<MarchaInimigosMng>();
+
+        if (marchaInimigos != null)
+        {
+            marchaInimigos.AdicionarInimigo();
+        }
     }
 
     public void EfetuarDanoAoInimigo(float valorDano)
     {
-        if (CanvasGameMng.PannelGamePlay.FimDeJogo == true) return;
+        if (CanvasGameMng.PannelGamePlay.FimDeJogo == true)
+            return;
 
-        // Impede que o inimigo receba dano depois de morrer
-        if (estaMorto) return;
+        if (estaMorto)
+            return;
 
         vidaInimigo -= valorDano;
 
@@ -38,14 +52,23 @@ public class DanoInimigo : MonoBehaviour
 
     public void DestruirInimigo()
     {
-        if (estaMorto) return;
+        if (estaMorto)
+            return;
 
         estaMorto = true;
         vidaInimigo = 0;
 
+        // Som de morte
+        if (GameManager.Audios != null && somMorte != null)
+        {
+            GameManager.Audios.TocarSom(somMorte);
+        }
+
         // Gerar moedas para o Player
         CanvasGameMng.PannelGamePlay.AdicionarMoedas(valorInimigo);
+
         CanvasGameMng.PannelGamePlay.TotalInimigosMortosPeloJogador += 1;
+
         CanvasGameMng.PannelGamePlay.ContarInimigoMorto();
 
         // Para o movimento
@@ -75,7 +98,6 @@ public class DanoInimigo : MonoBehaviour
         // Ativa a animação de morte
         animator.SetTrigger("Morte");
 
-        // Espera a animação terminar
         StartCoroutine(EsperarMorte());
     }
 
@@ -85,6 +107,13 @@ public class DanoInimigo : MonoBehaviour
             animator.GetCurrentAnimatorStateInfo(0).length
         );
 
+        // Informa que o inimigo foi removido
+        if (marchaInimigos != null)
+        {
+            marchaInimigos.RemoverInimigo();
+        }
+
+        // Destrói o inimigo
         Destroy(gameObject);
     }
 
@@ -92,9 +121,14 @@ public class DanoInimigo : MonoBehaviour
     {
         if (collision.CompareTag("Projetil"))
         {
-            float valorDano = collision.GetComponent<ProjetilControle>().Dano;
+            ProjetilControle projetil = collision.GetComponent<ProjetilControle>();
 
-            EfetuarDanoAoInimigo(valorDano);
+            if (projetil != null)
+            {
+                float valorDano = projetil.Dano;
+
+                EfetuarDanoAoInimigo(valorDano);
+            }
 
             Destroy(collision.gameObject);
         }

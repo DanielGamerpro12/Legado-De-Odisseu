@@ -16,5 +16,8 @@ MonoBehaviour:
     id: 4
     nome: Nivel 4
     totalInimigos: 175
+    totalMoedasColetadas: 0
+    tempoTotal: 0
+    melhorPontuacao: 0
     completado: 0
-  icone: {fileID: 21300000, guid: 2f1bce5c2351ace4ba5286dc2ae81bd2, type: 3}
+  icone: {fileID: 1133883038, guid: 5acdf393e133a6d4690ba0fc701ce076, type: 3}

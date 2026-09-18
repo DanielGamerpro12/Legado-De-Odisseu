@@ -1,11 +1,16 @@
+
 using UnityEngine;
+using UnityEngine.EventSystems;
 
-public class SomBotao : MonoBehaviour
+public class SomBotao : MonoBehaviour, IPointerClickHandler
 {
-    public AudioClip somClique;
+    public AudioClip somBotao;
 
-    public void Clique()
+    public void OnPointerClick(PointerEventData eventData)
     {
-        AudioMng.instance.TocarSom(somClique);
+        if (GameManager.Audios != null && somBotao != null)
+        {
+            GameManager.Audios.TocarSom(somBotao);
+        }
     }
 }

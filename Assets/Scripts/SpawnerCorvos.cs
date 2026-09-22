@@ -90,13 +90,8 @@ public class SpawnerCorvos : MonoBehaviour
             corvoScript.ConfigurarDirecao(direcao);
         }
 
-        Debug.Log(
-            "Corvo criado | Direção: " +
-            (direcao == 1 ? "Direita" : "Esquerda") +
-            " | Posição: " + posicao
-        );
+       
 
-        // Agenda o próximo
         AgendarProximoCorvo();
     }
 }

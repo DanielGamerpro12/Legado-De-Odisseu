@@ -24,7 +24,7 @@ public class DanoInimigo : MonoBehaviour
         sldVidaInimigo.value = vidaInimigo;
 
         // Encontra o gerenciador da marcha
-        marchaInimigos = FindObjectOfType<MarchaInimigosMng>();
+        marchaInimigos = FindFirstObjectByType<MarchaInimigosMng>();
 
         if (marchaInimigos != null)
         {

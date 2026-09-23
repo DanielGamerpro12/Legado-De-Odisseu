@@ -1,51 +1,84 @@
-
 using UnityEngine;
+using UnityEngine.InputSystem;
 
-public class CameraMouseLook : MonoBehaviour
+public class CameraLimitada : MonoBehaviour
 {
-    [Header("Sensibilidade")]
-    public float sensibilidade = 3f;
+    [Header("Velocidade")]
+    public float velocidadeMouse = 0.02f;
+    public float velocidadeToque = 0.02f;
 
-    [Header("Limites do eixo X")]
-    public float limiteXMin = -30f;
-    public float limiteXMax = 30f;
+    [Header("Limites Verticais")]
+    public float limiteCima = 10f;
+    public float limiteBaixo = -10f;
 
-    [Header("Limites do eixo Y")]
-    public float limiteYMin = -45f;
-    public float limiteYMax = 45f;
+    [Header("Limites Horizontais")]
+    public float limiteDireita = 10f;
+    public float limiteEsquerda = -10f;
 
-    private float rotacaoX;
-    private float rotacaoY;
+    private Vector3 posicaoInicial;
 
-    private float rotacaoInicialX;
-    private float rotacaoInicialY;
-
-    void Start()
+    private void Start()
     {
-        Vector3 rotacaoInicial = transform.eulerAngles;
-
-        rotacaoInicialX = rotacaoInicial.x;
-        rotacaoInicialY = rotacaoInicial.y;
-
-        rotacaoX = 0f;
-        rotacaoY = 0f;
+        posicaoInicial = transform.position;
     }
 
-    void Update()
+    private void Update()
     {
-        float mouseX = Input.GetAxis("Mouse X");
-        float mouseY = Input.GetAxis("Mouse Y");
+        MoverCamera();
+        LimitarCamera();
+    }
 
-        rotacaoY += mouseX * sensibilidade;
-        rotacaoX -= mouseY * sensibilidade;
+    void MoverCamera()
+    {
+        if (Mouse.current != null)
+        {
+            if (Mouse.current.leftButton.isPressed)
+            {
+                Vector2 movimento = Mouse.current.delta.ReadValue();
 
-        rotacaoX = Mathf.Clamp(rotacaoX, limiteXMin, limiteXMax);
-        rotacaoY = Mathf.Clamp(rotacaoY, limiteYMin, limiteYMax);
+                transform.position -= new Vector3(
+                    movimento.x * velocidadeMouse,
+                    movimento.y * velocidadeMouse,
+                    0
+                );
+            }
+        }
 
-        transform.rotation = Quaternion.Euler(
-            rotacaoInicialX + rotacaoX,
-            rotacaoInicialY + rotacaoY,
-            0f
+        if (Touchscreen.current != null)
+        {
+            var toque = Touchscreen.current.primaryTouch;
+
+            if (toque.press.isPressed)
+            {
+                Vector2 movimento = toque.delta.ReadValue();
+
+                transform.position -= new Vector3(
+                    movimento.x * velocidadeToque,
+                    movimento.y * velocidadeToque,
+                    0
+                );
+            }
+        }
+    }
+
+    void LimitarCamera()
+    {
+        Vector3 posicao = transform.position;
+
+        // Limite esquerda/direita
+        posicao.x = Mathf.Clamp(
+            posicao.x,
+            posicaoInicial.x + limiteEsquerda,
+            posicaoInicial.x + limiteDireita
         );
+
+        // Limite baixo/cima
+        posicao.y = Mathf.Clamp(
+            posicao.y,
+            posicaoInicial.y + limiteBaixo,
+            posicaoInicial.y + limiteCima
+        );
+
+        transform.position = posicao;
     }
 }

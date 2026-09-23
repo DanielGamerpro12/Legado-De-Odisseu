@@ -54,7 +54,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 310
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -146,28 +146,6 @@ TextureImporter:
       bones: []
       spriteID: 37cf97b7837efc140800000000000000
       internalID: 4742263162420198515
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Copilot_20260903_140902_1
-      rect:
-        serializedVersion: 2
-        x: 857
-        y: 672
-        width: 158
-        height: 344
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44281d362ee2f9ec0800000000000000
-      internalID: -3558073630727241148
       vertices: []
       indices: 
       edges: []

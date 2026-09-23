@@ -50,8 +50,9 @@ public class PannelLoja : MonoBehaviour
             listaTorres.Add(item);
         }
 
-        foreach (PoderSO poderSO in GameManager.GameData.poderes)
+        for (int i = 1; i < GameManager.GameData.poderes.Count; i++)
         {
+            PoderSO poderSO = GameManager.GameData.poderes[i];
             //Atribuir o poder ao player
             DBMng.InserirPoderesPlayer(poderSO.poder);
 

@@ -524,6 +524,7 @@ MonoBehaviour:
   vidaInimigo: 5000
   valorInimigo: 1500
   sldVidaInimigo: {fileID: 4720450103724713462}
+  somMorte: {fileID: 0}
 --- !u!114 &2111764349362643719
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -536,7 +537,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d076a4c98f53280459ba2e7e26db9c58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  velocidade: 0.3
+  velocidade: 1
 --- !u!95 &3323230236647826518
 Animator:
   serializedVersion: 7

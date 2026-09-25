@@ -1701,6 +1701,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5412231329992801575, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
+      propertyPath: musica
+      value: 
+      objectReference: {fileID: 8300000, guid: 65643064a9fae9e48b75605a0d999353, type: 3}
     - target: {fileID: 6133066724287380665, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
       propertyPath: m_Name
       value: GameManager

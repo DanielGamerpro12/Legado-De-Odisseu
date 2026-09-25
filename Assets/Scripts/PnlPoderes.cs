@@ -3,36 +3,103 @@ using UnityEngine.UI;
 
 public class PnlPoderes : MonoBehaviour
 {
-    [SerializeField] Image[] imgBtns;
-    [SerializeField] GameObject[] btnBloqueios;
+    [SerializeField] private Image[] imgBtns;
+    [SerializeField] private GameObject[] btnBloqueios;
 
     private Animator animator;
     private bool estaAberto = false;
 
-    [SerializeField] private Poder[] poderesPlayer;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private Poder[] poderesPlayer;
+
+    private void Start()
     {
         animator = GetComponent<Animator>();
-        poderesPlayer = DBMng.ObterTodosPoderesPlayer();
-        BloquearPoderes();
-        for (int i = 1; i < GameManager.GameData.poderes.Count; i++)
+
+        ConfigurarIcones();
+        AtualizarPoderesPlayer();
+    }
+
+    private void ConfigurarIcones()
+    {
+        // Limpa os ícones primeiro
+        for (int i = 0; i < imgBtns.Length; i++)
         {
-            imgBtns[i].sprite = GameManager.GameData.poderes[i].icone;
+            if (imgBtns[i] != null)
+            {
+                imgBtns[i].sprite = null;
+            }
         }
 
-        for (int i = 0; i < poderesPlayer.Length; i++)
+        // Percorre os PoderSO
+        foreach (PoderSO poderSO in GameManager.GameData.poderes)
         {
-            if(poderesPlayer[i].quantidade > 0)
+            if (poderSO == null)
+                continue;
+
+            if (poderSO.poder == null)
+                continue;
+
+            int id = poderSO.poder.id;
+
+            // ID começa em 1, mas o array começa em 0
+            int indice = id - 1;
+
+            if (indice < 0 || indice >= imgBtns.Length)
             {
-                btnBloqueios[poderesPlayer[i].id].SetActive(false);
-            }            
+                Debug.LogWarning(
+                    $"PnlPoderes: ID do poder {id} não possui slot correspondente."
+                );
+
+                continue;
+            }
+
+            if (imgBtns[indice] != null)
+            {
+                imgBtns[indice].sprite = poderSO.icone;
+            }
+        }
+    }
+
+    private void AtualizarPoderesPlayer()
+    {
+        poderesPlayer = DBMng.ObterTodosPoderesPlayer();
+
+        BloquearPoderes();
+
+        foreach (Poder poder in poderesPlayer)
+        {
+            if (poder == null)
+                continue;
+
+            if (poder.quantidade <= 0)
+                continue;
+
+            int id = poder.id;
+
+            // ID 1 -> slot 0
+            // ID 2 -> slot 1
+            // ID 3 -> slot 2
+            int indice = id - 1;
+
+            if (indice < 0 || indice >= btnBloqueios.Length)
+            {
+                Debug.LogWarning(
+                    $"PnlPoderes: ID do poder {id} não possui bloqueio correspondente."
+                );
+
+                continue;
+            }
+
+            if (btnBloqueios[indice] != null)
+            {
+                btnBloqueios[indice].SetActive(false);
+            }
         }
     }
 
     public void ExibirOuOcultarPainel()
     {
-        if (estaAberto == false)
+        if (!estaAberto)
         {
             animator.SetBool("exibirPainel", true);
             estaAberto = true;
@@ -42,50 +109,86 @@ public class PnlPoderes : MonoBehaviour
             animator.SetBool("exibirPainel", false);
             estaAberto = false;
         }
-
     }
 
     public void InvocarPoder(int id)
     {
+        // ID do poder começa em 1
+        // Slot da interface começa em 0
+        int indice = id - 1;
+
+        if (indice < 0 || indice >= btnBloqueios.Length)
+        {
+            Debug.LogWarning(
+                $"PnlPoderes: Não existe slot para o poder ID {id}."
+            );
+
+            return;
+        }
+
+        // Se estiver bloqueado, não faz nada
+        if (btnBloqueios[indice] != null &&
+            btnBloqueios[indice].activeSelf)
+        {
+            return;
+        }
+
+        // Tenta consumir o poder
+        if (!DBMng.ConsumirPoder(id))
+            return;
+
         switch (id)
         {
             case 1:
-                if (btnBloqueios[id].activeSelf == true) return;
-                if(DBMng.ConsumirPoder(id) == true)
-                {
-                    FindFirstObjectByType<HordaInimigosControle>().DestruirInimigosInstanciados();
-                    btnBloqueios[id].SetActive(true);
-                }
+
+                FindFirstObjectByType<HordaInimigosControle>()
+                    .DestruirInimigosInstanciados();
+
                 break;
+
             case 2:
-                if (btnBloqueios[id].activeSelf == true) return;
-                if (DBMng.ConsumirPoder(id) == true)
-                {
-                    CanvasGameMng.PannelGamePlay.IncrementarVidaJogador(Constants.PORCENTAGEM_RECUPERACAO_VIDA);
-                    btnBloqueios[id].SetActive(true);
-                }                
+
+                CanvasGameMng.PannelGamePlay
+                    .IncrementarVidaJogador(
+                        Constants.PORCENTAGEM_RECUPERACAO_VIDA
+                    );
+
                 break;
+
             case 3:
-                if (btnBloqueios[id].activeSelf == true) return;
-                if (DBMng.ConsumirPoder(id) == true)
-                {
-                    FindFirstObjectByType<HordaInimigosControle>().CongelarInimigos();
-                    btnBloqueios[id].SetActive(true);
-                }
+
+                FindFirstObjectByType<HordaInimigosControle>()
+                    .CongelarInimigos();
+
                 break;
+
+            default:
+
+                Debug.LogWarning(
+                    $"PnlPoderes: Poder com ID {id} não possui ação configurada."
+                );
+
+                return;
         }
 
-        poderesPlayer = DBMng.ObterTodosPoderesPlayer();
+        // Bloqueia novamente depois de usar
+        if (btnBloqueios[indice] != null)
+        {
+            btnBloqueios[indice].SetActive(true);
+        }
+
+        // Atualiza os dados
+        AtualizarPoderesPlayer();
     }
 
     private void BloquearPoderes()
     {
-        foreach(var btn in btnBloqueios)
+        foreach (GameObject btn in btnBloqueios)
         {
-            if(btn != null)
+            if (btn != null)
             {
                 btn.SetActive(true);
             }
         }
-    }    
+    }
 }

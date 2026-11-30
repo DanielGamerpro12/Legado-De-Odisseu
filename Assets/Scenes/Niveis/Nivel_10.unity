@@ -21665,17 +21665,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
---- !u!114 &564199772 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7051318397652572219, guid: 3928a0fbe786a9048bea4ad4bee069cb, type: 3}
-  m_PrefabInstance: {fileID: 564199771}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8978266540cde2f44b4dab16e3113fb0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!1001 &576547698
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -29081,7 +29070,7 @@ PrefabInstance:
     - target: {fileID: 6363250033508541625, guid: 558359ce4170a6c4bab8c3f738990e15, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 564199772}
+      objectReference: {fileID: 0}
     - target: {fileID: 6363250033508541625, guid: 558359ce4170a6c4bab8c3f738990e15, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
@@ -32999,6 +32988,63 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5995622323472878517, guid: b1590741dd9a39f409483af713c07059, type: 3}
   m_PrefabInstance: {fileID: 1082013696}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2016157743
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.6524
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 11.04194
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2603325467867851535, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6078760751938242415, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
+      propertyPath: m_Name
+      value: AudioManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bea179d1dca9ead4093a0d25c3cd5c63, type: 3}
 --- !u!4 &2016948579 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5995622323472878517, guid: b1590741dd9a39f409483af713c07059, type: 3}
@@ -34714,3 +34760,4 @@ SceneRoots:
   - {fileID: 289488204}
   - {fileID: 1314199452}
   - {fileID: 51000365}
+  - {fileID: 2016157743}

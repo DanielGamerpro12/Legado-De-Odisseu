@@ -1,10 +1,21 @@
+
+using System.Collections.Generic;
 using UnityEngine;
 
 public class AudioMng : MonoBehaviour
 {
+    [Header("Audio Sources")]
     public AudioSource audioMusica;
     public AudioSource audioSFX;
     public AudioSource audioMarcha;
+    public AudioSource audioChuva;
+
+    [Header("Volumes")]
+    [Range(0f, 1f)]
+    public float volumeAmbiente = 0.7f;
+
+    private HashSet<GameObject> inimigosMarchando =
+        new HashSet<GameObject>();
 
     private void Start()
     {
@@ -14,7 +25,13 @@ public class AudioMng : MonoBehaviour
             config.volumeMusica,
             config.volumeSFX
         );
+
+        AtualizarVolumeAmbiente(volumeAmbiente);
     }
+
+    // -------------------------
+    // VOLUMES
+    // -------------------------
 
     public void AtualizarVolumes(float volumeMusica, float volumeSFX)
     {
@@ -23,52 +40,46 @@ public class AudioMng : MonoBehaviour
         DBMng.SalvarVolumes(volumeMusica, volumeSFX);
     }
 
-    private void AtualizarVolumesSemSalvar(float volumeMusica, float volumeSFX)
+    private void AtualizarVolumesSemSalvar(
+        float volumeMusica,
+        float volumeSFX)
     {
-        // Garante que valores muito próximos de zero sejam realmente zero
-        if (volumeMusica <= 0.01f)
-            volumeMusica = 0f;
-
-        if (volumeSFX <= 0.01f)
-            volumeSFX = 0f;
-
         if (audioMusica != null)
-        {
             audioMusica.volume = volumeMusica;
-        }
 
         if (audioSFX != null)
-        {
             audioSFX.volume = volumeSFX;
-        }
 
         if (audioMarcha != null)
-        {
             audioMarcha.volume = volumeSFX;
-        }
+
+        if (audioChuva != null)
+            audioChuva.volume = volumeAmbiente;
     }
+
+    public void AtualizarVolumeAmbiente(float volume)
+    {
+        volumeAmbiente = Mathf.Clamp01(volume);
+
+        if (audioChuva != null)
+            audioChuva.volume = volumeAmbiente;
+    }
+
+    // -------------------------
+    // MÚSICAS
+    // -------------------------
 
     public void TocarMusica(AudioClip musica)
     {
         if (audioMusica == null || musica == null)
             return;
 
-        audioMusica.Stop();
-
-        audioMusica.clip = musica;
-        audioMusica.loop = true;
-        audioMusica.Play();
-    }
-
-    public void TocarMusicaUmaVez(AudioClip musica)
-    {
-        if (audioMusica == null || musica == null)
+        if (audioMusica.clip == musica && audioMusica.isPlaying)
             return;
 
         audioMusica.Stop();
-
         audioMusica.clip = musica;
-        audioMusica.loop = false;
+        audioMusica.loop = true;
         audioMusica.Play();
     }
 
@@ -81,42 +92,83 @@ public class AudioMng : MonoBehaviour
         audioMusica.clip = null;
     }
 
+    // -------------------------
+    // EFEITOS SONOROS
+    // -------------------------
+
     public void TocarSom(AudioClip som)
     {
         if (audioSFX != null && som != null)
-        {
             audioSFX.PlayOneShot(som);
-        }
     }
 
-    public void IniciarMarcha()
+    // -------------------------
+    // MARCHA DOS INIMIGOS
+    // -------------------------
+
+    public void RegistrarInimigoMarchando(GameObject inimigo)
     {
-        if (audioMarcha == null)
+        if (inimigo == null)
             return;
 
-        if (!audioMarcha.isPlaying)
-        {
-            audioMarcha.loop = true;
-            audioMarcha.Play();
-        }
+        bool adicionou = inimigosMarchando.Add(inimigo);
+
+        if (adicionou && inimigosMarchando.Count == 1)
+            IniciarMarcha();
     }
 
-    public void PararMarcha()
+    public void RemoverInimigoMarchando(GameObject inimigo)
     {
-        if (audioMarcha == null)
+        if (inimigo == null)
             return;
 
-        audioMarcha.Stop();
-        audioMarcha.clip = null;
+        inimigosMarchando.Remove(inimigo);
+
+        if (inimigosMarchando.Count == 0)
+            PararMarcha();
     }
 
-    private void OnDisable()
+    private void IniciarMarcha()
     {
-        PararMarcha();
+        if (audioMarcha == null || audioMarcha.isPlaying)
+            return;
+
+        audioMarcha.loop = true;
+        audioMarcha.Play();
     }
 
-    private void OnDestroy()
+    private void PararMarcha()
     {
-        PararMarcha();
+        if (audioMarcha != null)
+            audioMarcha.Stop();
+    }
+
+    // -------------------------
+    // CHUVA
+    // -------------------------
+
+    public void IniciarChuva()
+    {
+        if (audioChuva == null || audioChuva.isPlaying)
+            return;
+
+        audioChuva.loop = true;
+        audioChuva.Play();
+    }
+
+    public void PararChuva()
+    {
+        if (audioChuva != null)
+            audioChuva.Stop();
+    }
+
+    public void TocarChuva(AudioClip chuva)
+    {
+        if (audioChuva == null || chuva == null)
+            return;
+
+        audioChuva.clip = chuva;
+        audioChuva.loop = true;
+        audioChuva.Play();
     }
 }

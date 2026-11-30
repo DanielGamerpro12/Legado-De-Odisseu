@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
@@ -14,22 +15,12 @@ public class DanoInimigo : MonoBehaviour
     private Animator animator;
     private bool estaMorto = false;
 
-    private MarchaInimigosMng marchaInimigos;
-
     void Start()
     {
         animator = GetComponent<Animator>();
 
         sldVidaInimigo.maxValue = vidaInimigo;
         sldVidaInimigo.value = vidaInimigo;
-
-        // Encontra o gerenciador da marcha
-        marchaInimigos = FindFirstObjectByType<MarchaInimigosMng>();
-
-        if (marchaInimigos != null)
-        {
-            marchaInimigos.AdicionarInimigo();
-        }
     }
 
     public void EfetuarDanoAoInimigo(float valorDano)
@@ -106,12 +97,6 @@ public class DanoInimigo : MonoBehaviour
         yield return new WaitForSeconds(
             animator.GetCurrentAnimatorStateInfo(0).length
         );
-
-        // Informa que o inimigo foi removido
-        if (marchaInimigos != null)
-        {
-            marchaInimigos.RemoverInimigo();
-        }
 
         // Destrói o inimigo
         Destroy(gameObject);
